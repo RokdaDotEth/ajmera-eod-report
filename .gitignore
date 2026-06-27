@@ -1,0 +1,6 @@
+ajmera_eod_data_*.xlsx
+ajmera_eod_report_*.html
+ajmera_eod_report_*.pdf
+*.png
+__pycache__/
+*.pyc
