@@ -417,8 +417,13 @@ def main():
             if today_c and prev_c:
                 setv(f"A{r}", label); setv(f"B{r}", today_c)
                 setv(f"C{r}", (today_c - prev_c) / prev_c); setv(f"D{r}", today_c - prev_c)
+            else:
+                # Data unavailable for today — write label so the row is named correctly,
+                # and clear values so stale template data doesn't appear as real figures.
+                setv(f"A{r}", label); setv(f"B{r}", None); setv(f"C{r}", None); setv(f"D{r}", None)
         except Exception:
-            pass
+            # Fetch failed — clear the row rather than leaving template placeholder data.
+            setv(f"A{r}", label); setv(f"B{r}", None); setv(f"C{r}", None); setv(f"D{r}", None)
         r += 1
 
     setv("B74", n_ce); setv("C74", n_pe); setv("D74", round(n_pcr, 4) if n_pcr else None)
