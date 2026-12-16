@@ -1,0 +1,587 @@
+{
+ "schema": 1,
+ "slug": "anjali-labtech",
+ "company": "Anjali Labtech Limited",
+ "display_name": "Anjali Labtech",
+ "segment": "Mainboard",
+ "stage": "priced",
+ "as_of": "2026-12-16",
+ "tagline": "A Surat lab-grown diamond company that builds its own diamond-growing machines. Book-built issue of new shares plus an offer for sale.",
+ "sources": {
+  "OD": {
+   "name": "Abridged draft offer document (UDRHP-I), SEBI website",
+   "date": "2026-09-24",
+   "kind": "offer document",
+   "short": "Offer doc (draft)"
+  },
+  "M1": {
+   "name": "ipoji.com IPO page",
+   "date": "2026-12-16",
+   "kind": "market",
+   "short": "ipoji"
+  },
+  "M2": {
+   "name": "Trendlyne IPO page",
+   "date": "2026-12-16",
+   "kind": "market",
+   "short": "Trendlyne"
+  },
+  "M3": {
+   "name": "5paisa IPO page",
+   "date": "2026-12-16",
+   "kind": "market",
+   "short": "5paisa"
+  },
+  "M4": {
+   "name": "Kotak Neo IPO page (still shows draft placeholders)",
+   "date": "2026-12-16",
+   "kind": "market",
+   "short": "Kotak Neo"
+  }
+ },
+ "not_reached": [
+  "NSE and BSE issue pages: refused this session's network; dates stay tentative until the exchange notice",
+  "Final RHP: not found on the SEBI site yet; draft (Sep 2026) used for business, financials and risks",
+  "CRM lot-table mail: none yet for this IPO (usually arrives the afternoon before opening)"
+ ],
+ "fields": [
+  {
+   "section": "Issue",
+   "key": "company",
+   "label": "Company",
+   "type": "text",
+   "value": "Anjali Labtech Limited",
+   "src": {
+    "OD": "Anjali Labtech Limited",
+    "M1": "Anjali Labtech Limited",
+    "M4": "Anjali Labtech Limited"
+   },
+   "note": "Formerly Anjali Diamonds Private Limited"
+  },
+  {
+   "section": "Issue",
+   "key": "segment",
+   "label": "Segment",
+   "type": "text",
+   "value": "Mainboard",
+   "src": {
+    "M1": "Mainboard",
+    "M3": "Mainboard"
+   }
+  },
+  {
+   "section": "Issue",
+   "key": "exchanges",
+   "label": "Listing at",
+   "type": "text",
+   "value": "NSE & BSE",
+   "src": {
+    "M1": "NSE & BSE",
+    "M2": "NSE & BSE",
+    "M3": "NSE & BSE",
+    "M4": "NSE & BSE"
+   }
+  },
+  {
+   "section": "Dates",
+   "key": "open",
+   "label": "Issue opens",
+   "type": "date",
+   "value": "2026-12-18",
+   "src": {
+    "M1": "2026-12-18",
+    "M2": "2026-12-18",
+    "M3": "2026-12-18"
+   }
+  },
+  {
+   "section": "Dates",
+   "key": "close",
+   "label": "Issue closes",
+   "type": "date",
+   "value": "2026-12-22",
+   "src": {
+    "M1": "2026-12-22",
+    "M2": "2026-12-22",
+    "M3": "2026-12-22"
+   }
+  },
+  {
+   "section": "Dates",
+   "key": "allotment",
+   "label": "Allotment",
+   "type": "date",
+   "value": "2026-12-23",
+   "src": {
+    "M1": "2026-12-23",
+    "M2": "2026-12-23",
+    "M3": "2026-12-23"
+   }
+  },
+  {
+   "section": "Dates",
+   "key": "refund",
+   "label": "Refund",
+   "type": "date",
+   "value": "2026-12-24",
+   "src": {
+    "M2": "2026-12-24",
+    "M3": "2026-12-24"
+   }
+  },
+  {
+   "section": "Dates",
+   "key": "credit",
+   "label": "Credit of shares",
+   "type": "date",
+   "value": "2026-12-24",
+   "src": {
+    "M2": "2026-12-24",
+    "M3": "2026-12-24"
+   }
+  },
+  {
+   "section": "Dates",
+   "key": "listing",
+   "label": "Listing (tentative)",
+   "type": "date",
+   "value": "2026-12-28",
+   "src": {
+    "M1": "2026-12-28",
+    "M2": "2026-12-28",
+    "M3": "2026-12-28"
+   },
+   "note": "25 Dec is an exchange holiday (Christmas); confirm the listing date in the exchange notice"
+  },
+  {
+   "section": "Price",
+   "key": "face_value",
+   "label": "Face value",
+   "type": "money",
+   "value": 5,
+   "src": {
+    "OD": 5,
+    "M1": 5,
+    "M4": 5
+   }
+  },
+  {
+   "section": "Price",
+   "key": "price_low",
+   "label": "Price band (low)",
+   "type": "money",
+   "value": 512,
+   "src": {
+    "M1": 512,
+    "M2": 512,
+    "M3": 512
+   }
+  },
+  {
+   "section": "Price",
+   "key": "price_high",
+   "label": "Price band (high)",
+   "type": "money",
+   "value": 539,
+   "src": {
+    "M1": 539,
+    "M2": 539,
+    "M3": 539
+   }
+  },
+  {
+   "section": "Price",
+   "key": "lot",
+   "label": "Lot size (shares)",
+   "type": "int",
+   "value": 27,
+   "src": {
+    "M1": 27,
+    "M2": 27,
+    "M3": 27
+   }
+  },
+  {
+   "section": "Size",
+   "key": "issue_cr",
+   "label": "Issue size",
+   "type": "crore",
+   "value": 1100,
+   "src": {
+    "OD": 1225,
+    "M1": 1100,
+    "M2": 1100,
+    "M3": 1100,
+    "M4": 1225
+   },
+   "resolved": "The draft (Sep 2026) said up to ₹1,225 cr; the offer for sale was later cut from ₹300 cr to ₹175 cr. Three current issue pages agree on ₹1,100 cr. Confirm against the final RHP."
+  },
+  {
+   "section": "Size",
+   "key": "fresh_cr",
+   "label": "Fresh issue",
+   "type": "crore",
+   "value": 925,
+   "src": {
+    "OD": 925,
+    "M1": 925,
+    "M3": 925
+   }
+  },
+  {
+   "section": "Size",
+   "key": "ofs_cr",
+   "label": "Offer for sale",
+   "type": "crore",
+   "value": 175,
+   "src": {
+    "OD": 300,
+    "M1": 175,
+    "M2": 175
+   },
+   "resolved": "Draft offer document said up to ₹300 cr; current issue pages show ₹175 cr (32,46,753 shares x ₹539 = ₹175.0 cr). Confirm against the final RHP."
+  },
+  {
+   "section": "Size",
+   "key": "fresh_shares",
+   "label": "Fresh issue (shares)",
+   "type": "int",
+   "value": 17161410,
+   "src": {
+    "M1": 17161410,
+    "M3": 17161410
+   }
+  },
+  {
+   "section": "Size",
+   "key": "ofs_shares",
+   "label": "Offer for sale (shares)",
+   "type": "int",
+   "value": 3246753,
+   "src": {
+    "M1": 3246753,
+    "M2": 3246753,
+    "M3": 3246753
+   }
+  },
+  {
+   "section": "Size",
+   "key": "total_shares",
+   "label": "Total shares offered",
+   "type": "int",
+   "value": 20408163,
+   "src": {
+    "M1": 20408163,
+    "M3": 20408163
+   }
+  },
+  {
+   "section": "Size",
+   "key": "mcap_cr",
+   "label": "Market cap at upper band",
+   "type": "crore",
+   "value": 9010,
+   "src": {
+    "M1": 9010,
+    "M2": 9010,
+    "M3": 9010
+   }
+  },
+  {
+   "section": "Size",
+   "key": "reservation",
+   "label": "Reservation",
+   "type": "text",
+   "value": "QIB 50% · NII 15% · Retail 35%",
+   "src": {
+    "M2": "QIB 50% · NII 15% · Retail 35%"
+   },
+   "note": "ipoji gives only the 35% retail share, which matches"
+  },
+  {
+   "section": "People",
+   "key": "promoters",
+   "label": "Promoters",
+   "type": "text",
+   "value": "Rajnikant M Radadiya; Sandipbhai Madhubhai Radadiya",
+   "src": {
+    "OD": "Rajnikant M Radadiya; Sandipbhai Madhubhai Radadiya",
+    "M1": "Rajnikant M Radadiya; Sandipbhai Madhubhai Radadiya",
+    "M3": "Rajnikant M Radadiya; Sandipbhai Madhubhai Radadiya"
+   }
+  },
+  {
+   "section": "People",
+   "key": "sellers",
+   "label": "Selling shareholders",
+   "type": "text",
+   "value": "Three promoter group members (Shilpaben R Radadiya, Nehalben S Radadiya, Madhubhai S Raddiya)",
+   "src": {
+    "OD": "Three promoter group members (Shilpaben R Radadiya, Nehalben S Radadiya, Madhubhai S Raddiya)"
+   },
+   "note": "Names from the draft. Each seller's share of the smaller ₹175 cr OFS is not confirmed. 'Raddiya' spelt as in the draft"
+  },
+  {
+   "section": "People",
+   "key": "promoter_pre",
+   "label": "Promoter holding pre-issue",
+   "type": "pct",
+   "value": 99.53,
+   "src": {
+    "M1": 99.53
+   }
+  },
+  {
+   "section": "People",
+   "key": "promoter_post",
+   "label": "Promoter holding post-issue",
+   "type": "pct",
+   "value": 87.37,
+   "src": {
+    "M1": 87.37,
+    "M2": 87.37,
+    "M3": 87.37
+   }
+  },
+  {
+   "section": "People",
+   "key": "brlm",
+   "label": "Lead managers",
+   "type": "text",
+   "value": "IIFL Capital Services; Axis Capital",
+   "src": {
+    "OD": "IIFL Capital Services; Axis Capital",
+    "M1": "IIFL Capital Services; Axis Capital",
+    "M2": "IIFL Capital Services; Axis Capital"
+   }
+  },
+  {
+   "section": "People",
+   "key": "registrar",
+   "label": "Registrar",
+   "type": "text",
+   "value": "MUFG Intime India Pvt. Ltd.",
+   "src": {
+    "OD": "MUFG Intime India Pvt. Ltd.",
+    "M1": "MUFG Intime India Pvt. Ltd.",
+    "M2": "MUFG Intime India Pvt. Ltd."
+   }
+  },
+  {
+   "section": "Financials",
+   "key": "eps_latest",
+   "label": "EPS FY26 (basic)",
+   "type": "money",
+   "value": 13.4,
+   "src": {
+    "OD": 13.4,
+    "M1": 13.39
+   },
+   "tolerance_pct": 0.5
+  },
+  {
+   "section": "Financials",
+   "key": "nav_latest",
+   "label": "NAV per share FY26",
+   "type": "money",
+   "value": 34.6,
+   "src": {
+    "OD": 34.6
+   }
+  },
+  {
+   "section": "Financials",
+   "key": "ronw_latest",
+   "label": "RoNW FY26",
+   "type": "pct",
+   "value": 48.01,
+   "src": {
+    "OD": 48.01,
+    "M1": 48.01
+   }
+  },
+  {
+   "section": "Financials",
+   "key": "rev_latest",
+   "label": "Revenue from operations FY26",
+   "type": "crore",
+   "value": 615.51,
+   "src": {
+    "OD": 615.51,
+    "M2": 615.5,
+    "M1": 624.39
+   },
+   "tolerance_pct": 0.1,
+   "resolved": "ipoji's ₹624.39 cr matches total income, not revenue from operations. 5paisa's ₹532.16 cr is standalone. Used the restated consolidated figure from the offer document."
+  },
+  {
+   "section": "Financials",
+   "key": "pat_latest",
+   "label": "PAT FY26",
+   "type": "crore",
+   "value": 200.92,
+   "src": {
+    "OD": 200.92,
+    "M1": 200.92,
+    "M2": 200.9
+   },
+   "tolerance_pct": 0.1
+  }
+ ],
+ "financials": {
+  "basis": "Restated consolidated, ₹ crore",
+  "source": "OD",
+  "periods": [
+   "FY24",
+   "FY25",
+   "FY26",
+   "Q1 FY27"
+  ],
+  "rows": [
+   {
+    "label": "Revenue from operations",
+    "values": [
+     223.19,
+     472.5,
+     615.51,
+     239.1
+    ]
+   },
+   {
+    "label": "EBITDA",
+    "values": [
+     109.87,
+     184.64,
+     264.22,
+     null
+    ]
+   },
+   {
+    "label": "EBITDA margin",
+    "pct": true,
+    "values": [
+     49.2,
+     39.1,
+     42.9,
+     null
+    ]
+   },
+   {
+    "label": "Profit after tax",
+    "values": [
+     90.06,
+     146.79,
+     200.92,
+     77.58
+    ]
+   },
+   {
+    "label": "PAT margin",
+    "pct": true,
+    "values": [
+     40.4,
+     31.1,
+     32.6,
+     32.4
+    ]
+   },
+   {
+    "label": "Net worth",
+    "values": [
+     172.33,
+     318.56,
+     518.96,
+     596.5
+    ]
+   },
+   {
+    "label": "Total borrowings",
+    "values": [
+     18.95,
+     111.94,
+     137.83,
+     146.15
+    ]
+   },
+   {
+    "label": "EPS, basic (₹)",
+    "plain": true,
+    "values": [
+     6.0,
+     9.79,
+     13.4,
+     null
+    ]
+   },
+   {
+    "label": "RoNW",
+    "pct": true,
+    "values": [
+     70.51,
+     59.82,
+     48.01,
+     null
+    ]
+   }
+  ],
+  "footnote": "FY24 to FY26 from the draft offer document. Q1 FY27 (three months to 30 Jun 2026) from current issue pages, not yet checked against the RHP; Q1 EBITDA not available."
+ },
+ "valuation": {
+  "price": 539,
+  "eps": 13.4,
+  "nav": 34.6,
+  "eps_label": "FY26 basic EPS",
+  "peers_note": "The draft offer document says no listed company in India is an exact match for its business, so it gives no direct peer set. Market pages compare it with jewellery companies, which run a different business model."
+ },
+ "business": {
+  "headline": "What the company does",
+  "paragraphs": [
+   "Anjali Labtech was set up in Surat in May 2021 (as Anjali Diamonds Private Limited) and works across the lab-grown diamond chain. It designs and builds MPCVD machines, the reactors that grow diamonds, and uses them to grow rough diamonds that it then cuts and polishes.",
+   "It also sells the machines to other growers, makes lab-grown diamond jewellery, and grows diamond wafers for uses such as semiconductors, optics and lasers. In FY26 it began making machine parts on CNC lines."
+  ],
+  "facts": [
+   "Machine sales were 31.84% of FY26 revenue",
+   "Exports were 34.11% of FY26 revenue",
+   "Top 10 customers were 59.37% of FY26 revenue",
+   "Offer document cites about 36% of the global and 41% of the Indian MPCVD machine market by volume (31 Mar 2026)",
+   "Seven manufacturing units in Surat; subsidiaries in the US (Anjali Diamond Inc.) and India (Geer Jewelry)"
+  ]
+ },
+ "objects": {
+  "note": "From the draft offer document; amounts in ₹ crore",
+  "rows": [
+   {
+    "item": "Capex to build and install MPCVD machines for its own diamond growing",
+    "amount": 524.56
+   },
+   {
+    "item": "Construction of Anjali Corporate House, Moje Kosmada, Surat",
+    "amount": 74.27
+   },
+   {
+    "item": "Prepay or repay part of its borrowings",
+    "amount": 75.0
+   },
+   {
+    "item": "General corporate purposes",
+    "amount": null
+   }
+  ]
+ },
+ "strengths": [
+  "Covers the whole lab-grown diamond chain, from making growing machines to finished jewellery",
+  "Designs and builds its own MPCVD machines, and sells them to other growers",
+  "In-house R&D team working with outside technical partners",
+  "Seven manufacturing units, all in Surat"
+ ],
+ "risks": [
+  "Short operating history: the company was incorporated in 2021",
+  "Machine sales are about a third of revenue, so lower demand from growers would hurt results",
+  "Ten customers made up 59.37% of FY26 revenue",
+  "US tariffs on Indian diamond products, with exports at 34.11% of FY26 revenue",
+  "Demand depends on how buyers see lab-grown diamonds against natural ones, and is seasonal",
+  "Relies on a small group of suppliers without long-term contracts",
+  "No exact listed peer, which makes the issue price harder to compare"
+ ],
+ "basis_line": "Business, financials and risks are from the draft offer document filed with SEBI (September 2026). Price band, dates and issue size are from current public issue information, checked across three sources."
+}

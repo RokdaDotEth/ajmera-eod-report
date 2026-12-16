@@ -1,0 +1,8 @@
+weasyprint==70.0
+pymupdf>=1.26
+segno>=1.6
+opencv-python-headless>=4.10
+numpy>=2.0
+pillow>=11.0
+google-api-python-client>=2.150
+google-auth>=2.35

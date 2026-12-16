@@ -1,0 +1,31 @@
+/* Ajmera X-Change night mode, from Brand Books > Ajmera X-Change > night-mode */
+@font-face { font-family: "Inter"; font-weight: 400; src: url("../assets/fonts/Inter-Regular.otf"); }
+@font-face { font-family: "Inter"; font-weight: 500; src: url("../assets/fonts/Inter-Medium.otf"); }
+@font-face { font-family: "Inter"; font-weight: 600; src: url("../assets/fonts/Inter-SemiBold.otf"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("../assets/fonts/Inter-Bold.otf"); }
+@font-face { font-family: "Inter Display"; font-weight: 500; src: url("../assets/fonts/InterDisplay-Medium.otf"); }
+@font-face { font-family: "Inter Display"; font-weight: 600; src: url("../assets/fonts/InterDisplay-SemiBold.otf"); }
+@font-face { font-family: "Inter Display"; font-weight: 700; src: url("../assets/fonts/InterDisplay-Bold.otf"); }
+
+:root {
+  --bg: #081828; --panel: #102030; --panel-2: #0c1c2c; --deep: #000818;
+  --ink: #eef0f7; --ink-2: #c9cede; --muted: #93a0b5;
+  --mist: #D2CDE7; --lilac: #A79ECD; --violet: #7E71B1; --violet3: #8279B0;
+  --rule: #008DD2; --cyan: #1BA6C9; --green: #3FC27A; --amber: #E5A93A; --red: #E8665A;
+  --hair: rgba(210, 205, 231, .14);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); font-family: "Inter", sans-serif; }
+.display { font-family: "Inter Display", "Inter", sans-serif; }
+.eyebrow { color: var(--cyan); font-weight: 600; text-transform: uppercase; }
+.label { color: var(--muted); font-weight: 500; text-transform: uppercase; }
+.canvas { position: relative; overflow: hidden;
+  background:
+    radial-gradient(circle at 84% 20%, rgba(126, 113, 177, .30) 0, rgba(60, 60, 110, .12) 22%, rgba(8, 24, 40, 0) 42%),
+    linear-gradient(170deg, #0b1828 0%, #081624 55%, #0a2233 100%); }
+.ring { position: absolute; border-radius: 50%; border: 1.5px solid rgba(210, 205, 231, .12); }
+.qrtile { background: #ECEAF5; border-radius: 18px; }
+.qrtile svg { display: block; width: 100%; height: 100%; }
+.cta { color: var(--cyan); font-weight: 700; letter-spacing: .24em; text-transform: uppercase; }
+.url { color: var(--muted); }
+.disc-label { color: var(--amber); font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
